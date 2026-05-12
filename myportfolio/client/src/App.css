@@ -1,0 +1,412 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(135deg, #c63bd2dc, #0f172a, #111827);
+  color: white;
+  overflow-x: hidden;
+}
+/* Hero Buttons */
+
+.hero-buttons {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.hero-buttons a {
+  text-decoration: none;
+  padding: 14px 28px;
+  border-radius: 14px;
+  font-weight: 600;
+  transition: 0.3s ease;
+  font-size: 16px;
+}
+
+/* Resume Button */
+
+.resume-btn {
+  background: #5abd14;
+  color: white;
+}
+
+/* GitHub Button */
+
+.profile-btn {
+  background: #000000;
+  color: white;
+}
+
+/* LinkedIn Button */
+
+.linkedin-btn {
+  background: #0256a9;
+  color: white;
+}
+
+/* Hover Effect */
+
+.hero-buttons a:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+.container {
+  width: 100%;
+}
+
+/* Navbar */
+
+.navbar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 80px;
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+  background: rgba(2, 6, 23, 0.8);
+  backdrop-filter: blur(10px);
+}
+
+.logo {
+  font-size: 34px;
+  font-weight: 700;
+  color: #38bdf8;
+}
+
+.nav-links {
+  display: flex;
+  gap: 35px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+  transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #38bdf8;
+}
+
+/* Hero Section */
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 20px;
+  position: relative;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: #38bdf8;
+  filter: blur(150px);
+  opacity: 0.2;
+}
+
+.hero-content {
+  max-width: 900px;
+}
+
+.hero-content h1 {
+  font-size: 82px;
+  font-weight: 700;
+  color: #38bdf8;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 24px;
+  color: #cbd5e1;
+  line-height: 1.7;
+}
+
+.hero-buttons {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.hero-buttons a {
+  text-decoration: none;
+  padding: 14px 30px;
+  border-radius: 14px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.hero-buttons a:first-child {
+  background: #38bdf8;
+  color: black;
+}
+
+.hero-buttons a:last-child {
+  border: 2px solid #38bdf8;
+  color: #38bdf8;
+}
+
+.hero-buttons a:hover {
+  transform: translateY(-5px);
+}
+
+/* Sections */
+
+.about,
+.skills,
+.education,
+.projects {
+  width: 85%;
+  margin: auto;
+  margin-bottom: 120px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 48px;
+  margin-bottom: 50px;
+}
+
+/* About */
+
+.about-card {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(12px);
+  padding: 50px;
+  border-radius: 30px;
+  text-align: center;
+  line-height: 1.9;
+  color: #cbd5e1;
+  box-shadow: 0 10px 30px rgba(235, 231, 231, 0.3);
+}
+
+/* Skills */
+
+.skill-box {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.skill-box span {
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+  color: black;
+  padding: 14px 24px;
+  border-radius: 14px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.skill-box span:hover {
+  transform: scale(1.08);
+}
+
+/* Education */
+
+.education-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.education-card {
+  width: 420px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(12px);
+  padding: 40px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.education-card h3 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.education-card p {
+  color: #cbd5e1;
+  margin-top: 8px;
+}
+
+/* Projects */
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 35px;
+}
+
+.project-card {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(12px);
+  padding: 30px;
+  border-radius: 25px;
+  transition: 0.4s ease;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+}
+
+.project-card h3 {
+  color: #38bdf8;
+  margin-bottom: 15px;
+}
+
+.project-card p {
+  color: #cbd5e1;
+  line-height: 1.7;
+}
+
+.tech-stack {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tech-stack span {
+  background: #38bdf8;
+  color: black;
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.links {
+  margin-top: 25px;
+  display: flex;
+  gap: 15px;
+}
+
+.links a {
+  text-decoration: none;
+  padding: 12px 18px;
+  border-radius: 10px;
+  background: #2563eb;
+  color: white;
+  transition: 0.3s ease;
+}
+
+.links a:hover {
+  transform: scale(1.05);
+}
+
+/* Skills Page */
+
+.page-section {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 50px;
+}
+
+.page-section h1 {
+  font-size: 60px;
+}
+
+.skills-grid {
+  width: 100%;
+  margin-top: 60px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.skill-card {
+  background: rgba(255,255,255,0.05);
+  padding: 35px;
+  border-radius: 25px;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-10px);
+}
+
+.skill-card h3 {
+  color: #38bdf8;
+  margin-bottom: 15px;
+}
+
+.skill-card p {
+  color: #cbd5e1;
+  line-height: 1.7;
+}
+.education-grid {
+  width: 100%;
+  margin-top: 60px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.back-btn {
+  margin-top: 40px;
+  text-decoration: none;
+  background: #38bdf8;
+  color: black;
+  padding: 14px 28px;
+  border-radius: 14px;
+  font-weight: 600;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .hero-content h1 {
+    font-size: 52px;
+  }
+
+  .hero-content p {
+    font-size: 18px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .section-title {
+    font-size: 36px;
+  }
+
+  .education-card {
+    width: 100%;
+  }
+}
